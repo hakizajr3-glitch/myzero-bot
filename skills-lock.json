@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "polymarket-trading": {
+      "source": "lacymorrow/openclaw-polymarket-trading-skill",
+      "sourceType": "github",
+      "computedHash": "09561220449f3db1dbe5fa7d971824177067a4d5d407668b74460ff12f2188db"
+    }
+  }
+}
